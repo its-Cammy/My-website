@@ -1,0 +1,24 @@
+Relative units
+em- Em units are based on the font size of the current element. When you specify
+font-size in ems, it will be relative to the inherited size for that element. The other tricky aspect to using ems is that they are based on the inherited
+size of the element, which means that their size is based on the context in
+which they are applied.
+ex
+rem-The rem unit, which stands for 'root em' is always relative to the size of the root (html) element. If the root size is 16 pixels, then 1 rem = 16 pixels.
+ch
+vw
+vh
+vmin
+vmax
+
+Absolute units
+px
+in
+mm
+cm
+q
+pt
+pc
+
+Notes
+
